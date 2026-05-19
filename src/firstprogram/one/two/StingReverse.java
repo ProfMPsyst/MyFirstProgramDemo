@@ -8,7 +8,7 @@ import java.util.Scanner;
 
 /**
  *
- * @author pate1823
+ * @author Megha Patel, 2026
  */
 public class StingReverse {
 
