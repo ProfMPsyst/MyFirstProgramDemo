@@ -8,7 +8,7 @@ import java.util.Scanner;
 
 /**
  *
- * @author Megha Patel, 2026
+ * @author Megha, 2026
  */
 public class StingReverse {
 
@@ -41,6 +41,8 @@ public class StingReverse {
                 System.out.print(revString[i]);
         }
          System.out.println("");
+         System.out.println("Hello");
+        
     }
     
 }
